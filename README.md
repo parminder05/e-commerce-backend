@@ -93,4 +93,24 @@ http://localhost:8080
 
 ## Future Enhancements
 
--
+-Spring Security and JWT authentication
+
+-Role-based authorization
+
+-Swagger / OpenAPI documentation
+
+-Unit and integration testing
+
+-Product image uploads
+
+-Payment gateway integration
+
+-Cloud deployment
+
+Author
+
+Parminder Pall Singh
+
+GitHub: @parminder05
+
+This project is being developed to strengthen practical knowledge of Java backend development, Spring Boot, REST APIs, database management, and application architecture.
